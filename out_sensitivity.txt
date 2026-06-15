@@ -1,0 +1,22 @@
+==================== LAMBDA SENSITIVITY ANALYSIS ====================
+Grid: lambda from 0.5 to 0.8 (13 points)
+
+--- Project S3 ---
+  Modal class      : C3 Development (stable over 100% of the grid)
+  Robustness       : STABLE
+  Switching points : none (invariant to lambda)
+  Trajectory       : 0.500:C3 0.525:C3 0.550:C3 0.575:C3 0.600:C3 0.625:C3 0.650:C3 0.675:C3 0.700:C3 0.725:C3 0.750:C3 0.775:C3 0.800:C3
+
+--- Project S4 ---
+  Modal class      : C3 Development (stable over 85% of the grid)
+  Robustness       : BORDERLINE
+  Switching points : lambda=0.55
+  Trajectory       : 0.500:C2 0.525:C2 0.550:C3 0.575:C3 0.600:C3 0.625:C3 0.650:C3 0.675:C3 0.700:C3 0.725:C3 0.750:C3 0.775:C3 0.800:C3
+
+--- Project S5 ---
+  Modal class      : C4 Integrated (stable over 54% of the grid)
+  Robustness       : VOLATILE
+  Switching points : lambda=0.55, lambda=0.725, lambda=0.8
+  Trajectory       : 0.500:C3 0.525:C3 0.550:C4 0.575:C4 0.600:C4 0.625:C4 0.650:C4 0.675:C4 0.700:C4 0.725:C3 0.750:C3 0.775:C3 0.800:C2
+
+[sensitivity_output.json written]

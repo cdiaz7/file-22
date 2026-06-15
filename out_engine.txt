@@ -1,0 +1,46 @@
+q-ROF performance matrix (scores in [0,1]):
+[[0.739 0.794 0.441 0.581 0.739]
+ [0.581 0.739 0.318 0.462 0.706]
+ [0.89  0.927 0.187 0.21  0.739]] 
+
+Bayesian-BWM weights: {'Planning/Lifecycle': 0.248, 'Systems Integration': 0.232, 'Operation&Maintenance': 0.163, 'Emissions/LCA': 0.124, 'Collaboration': 0.233} 
+
+=== Maturity report: S3 ===
+Maturity level: C3 Development
+
+Diagnosis:
+Project S3 was sorted into C3 Development. The classification is driven by its weakest capabilities [Operation&Maintenance (score=0.441); Emissions/LCA (score=0.581); Planning/Lifecycle (score=0.739)], weighted by expert-derived Bayesian-BWM importance. Reconciliation note: non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators.
+
+Prescriptive capability pathway:
+  - Develop CSF: Deploy interoperable DT data pipeline
+  - Develop CSF: Institutionalise O&M capability routines
+  - Prioritise capability uplift in 'Operation&Maintenance' before advancing to C4 Integrated.
+  - Prioritise capability uplift in 'Emissions/LCA' before advancing to C4 Integrated.
+  - Prioritise capability uplift in 'Planning/Lifecycle' before advancing to C4 Integrated. 
+
+=== Maturity report: S4 ===
+Maturity level: C3 Development
+
+Diagnosis:
+Project S4 was sorted into C3 Development. The classification is driven by its weakest capabilities [Operation&Maintenance (score=0.318); Emissions/LCA (score=0.462); Planning/Lifecycle (score=0.581)], weighted by expert-derived Bayesian-BWM importance. Reconciliation note: non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators.
+
+Prescriptive capability pathway:
+  - Develop CSF: Deploy interoperable DT data pipeline
+  - Develop CSF: Institutionalise O&M capability routines
+  - Prioritise capability uplift in 'Operation&Maintenance' before advancing to C4 Integrated.
+  - Prioritise capability uplift in 'Emissions/LCA' before advancing to C4 Integrated.
+  - Prioritise capability uplift in 'Planning/Lifecycle' before advancing to C4 Integrated. 
+
+=== Maturity report: S5 ===
+Maturity level: C2 Basic
+
+Diagnosis:
+Project S5 was sorted into C2 Basic. The classification is driven by its weakest capabilities [Operation&Maintenance (score=0.187); Emissions/LCA (score=0.21); Collaboration (score=0.739)], weighted by expert-derived Bayesian-BWM importance. Reconciliation note: non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators.
+
+Prescriptive capability pathway:
+  - Develop CSF: Standardise lifecycle data handover
+  - Develop CSF: Establish BIM-FM protocol
+  - Prioritise capability uplift in 'Operation&Maintenance' before advancing to C3 Development.
+  - Prioritise capability uplift in 'Emissions/LCA' before advancing to C3 Development.
+  - Prioritise capability uplift in 'Collaboration' before advancing to C3 Development. 
+

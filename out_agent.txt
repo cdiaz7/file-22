@@ -1,0 +1,62 @@
+Bayesian-BWM weights: {'Planning/Lifecycle': 0.248, 'Systems Integration': 0.232, 'Operation&Maintenance': 0.163, 'Emissions/LCA': 0.124, 'Collaboration': 0.233} 
+
+================ MATURITY REPORT — S3 ================
+Context           : construction
+Maturity level    : C3 Development
+Reconciliation    : non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators
+Audit fingerprint : f715f41858c97b32
+
+Diagnosis (F3):
+  Project S3 (construction) is assessed at maturity level C3 Development. The decisive factors are the organisation's least-developed capabilities [Operation&Maintenance (0.581); Emissions/LCA (0.581); Planning/Lifecycle (0.739)]. Because the assessment is non-compensatory, these weaknesses cannot be offset by stronger areas and therefore define the next development step.
+
+Binding constraints (non-compensation): Operation&Maintenance, Emissions/LCA
+
+Prescriptive capability pathway (F4):
+  [CSF -> C4 Integrated] Deploy interoperable DT data pipeline
+  [CSF -> C4 Integrated] Institutionalise O&M capability routines
+  [SEIZING] Develop seizing capability in 'Operation&Maintenance' via project delivery routines before advancing to C4 Integrated.
+  [SENSING] Develop sensing capability in 'Emissions/LCA' via project delivery routines before advancing to C4 Integrated. 
+
+================ MATURITY REPORT — S4 ================
+Context           : construction
+Maturity level    : C3 Development
+Reconciliation    : non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators
+Audit fingerprint : 5fd525cb92b841f6
+
+Diagnosis (F3):
+  Project S4 (construction) is assessed at maturity level C3 Development. The decisive factors are the organisation's least-developed capabilities [Operation&Maintenance (0.462); Emissions/LCA (0.462); Planning/Lifecycle (0.581)]. Because the assessment is non-compensatory, these weaknesses cannot be offset by stronger areas and therefore define the next development step.
+
+Binding constraints (non-compensation): Planning/Lifecycle, Operation&Maintenance, Emissions/LCA
+
+Prescriptive capability pathway (F4):
+  [CSF -> C4 Integrated] Deploy interoperable DT data pipeline
+  [CSF -> C4 Integrated] Institutionalise O&M capability routines
+  [SENSING] Develop sensing capability in 'Planning/Lifecycle' via project delivery routines before advancing to C4 Integrated.
+  [SEIZING] Develop seizing capability in 'Operation&Maintenance' via project delivery routines before advancing to C4 Integrated.
+  [SENSING] Develop sensing capability in 'Emissions/LCA' via project delivery routines before advancing to C4 Integrated. 
+
+================ MATURITY REPORT — S5 ================
+Context           : maintenance
+Maturity level    : C4 Integrated
+Reconciliation    : non-compensatory veto pulled the class down: a critical weakness could not be offset by strong indicators
+Audit fingerprint : f46ef4a1f574d106
+
+Diagnosis (F3):
+  Project S5 (maintenance) is assessed at maturity level C4 Integrated. The decisive factors are the organisation's least-developed capabilities [Operation&Maintenance (0.318); Emissions/LCA (0.346); Collaboration (0.739)]. Because the assessment is non-compensatory, these weaknesses cannot be offset by stronger areas and therefore define the next development step.
+
+Binding constraints (non-compensation): Operation&Maintenance, Emissions/LCA, Collaboration
+
+Prescriptive capability pathway (F4):
+  [CSF -> C5 Optimized/Resilient] Embed resilience-oriented adaptive planning
+  [CSF -> C5 Optimized/Resilient] Integrate emissions/LCA governance
+  [SEIZING] Develop seizing capability in 'Operation&Maintenance' via asset O&M routines before advancing to C5 Optimized/Resilient.
+  [SENSING] Develop sensing capability in 'Emissions/LCA' via asset O&M routines before advancing to C5 Optimized/Resilient.
+  [RECONFIGURING] Develop reconfiguring capability in 'Collaboration' via asset O&M routines before advancing to C5 Optimized/Resilient. 
+
+=== AUDIT TRAIL (reproducibility fingerprint: facee51052387108 ) ===
+ - F1_interpret
+ - weighting_bayesian_bwm
+ - F3_F4_result
+ - F3_F4_result
+ - F3_F4_result
+ - F2_orchestrate

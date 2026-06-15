@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Office / editor temp files
+~$*
+*.tmp
+~WRL*.tmp
+
+# Claude Code local config
+.claude/

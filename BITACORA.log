@@ -1,0 +1,19 @@
+2026-06-10 10:21 | RECIBIDO   | artigo3_final_completo.docx, mm5_engine.py, mm5_agent.py, mm5_sensitivity.py
+2026-06-10 14:12 | EXTRAIDO   | article_extracted.txt + extracted_media/ (4 figuras PNG del docx)
+2026-06-10 14:22 | CREADO     | make_revised_docx.py -> artigo3_final_completo_REVISADO.docx (reescritura, LaTeX residual corregido)
+2026-06-10 14:34 | EJECUTADO  | mm5_engine.py, mm5_agent.py, mm5_sensitivity.py -> out_engine.txt, out_agent.txt, out_sensitivity.txt, sensitivity_output.json
+2026-06-10 14:35 | EJECUTADO  | sonda de calibracion cruzada -> out_probe.txt (Figs 3-4 = datos-engine + umbrales-agent q=0.08 p=0.20 v=0.55)
+2026-06-10 14:36 | CREADO     | RESULTADOS_VERIFICACION.md (6 hallazgos mayores, 9 menores, 7 acciones recomendadas R1-R7)
+2026-06-10 14:47 | CREADO     | mm5_simulacion.py -> mm5_simulacion.db + mm5_datos_simulados.xlsx (8 proyectos, 11 expertos, seed=42)
+2026-06-10 15:49 | CREADO     | Figura1_arquitectura.drawio (arquitectura 5 capas, editable)
+2026-06-10 20:56 | CREADO     | Figura2_flujo_agente.drawio (flujo F1-F4 del agente, editable)
+2026-06-11 12:00 | CREADO     | make_figuras_3_4.py -> Figura3_perfiles_pesos.png + Figura4_sensibilidad_lambda.png (300 dpi, calibracion verificada, salida identica a figuras del articulo) [R1 figuras: HECHO]
+2026-06-11 12:05 | CREADO     | BITACORA.md + BITACORA.log (registro maestro de la carpeta)
+2026-06-11 12:05 | PENDIENTE  | R1-resto: unificar datos/umbrales dentro de los 3 scripts mm5_*
+2026-06-11 12:05 | PENDIENTE  | R2: corregir reconciliacion ElectreTriNC.assign (ascendente degenerado, codigo muerto _outranks)
+2026-06-11 12:05 | PENDIENTE  | R3: condicionar mensaje de veto a que el veto actue de verdad
+2026-06-11 12:05 | PENDIENTE  | R4: fingerprint de auditoria sin timestamp (reproducible)
+2026-06-11 12:05 | PENDIENTE  | R5: recalcular 8 casos reales con motor corregido; sustituir cifras MAFE-Tri (100%/60%, 95%, 7xC4+1xC3)
+2026-06-11 12:05 | PENDIENTE  | R6: Bayesian BWM real o declarar surrogate
+2026-06-11 12:05 | PENDIENTE  | R7: menores (Zadeh 1965, Fig1 vs 9 dimensiones, 5 indicadores, 95% vs 0.3s, lambda unificado, refs Jazairy/Zhou)
+2026-06-11 12:05 | PENDIENTE  | R8: exportar Figs 1-2 de drawio a PNG/PDF e insertar las 4 figuras nuevas en el docx revisado

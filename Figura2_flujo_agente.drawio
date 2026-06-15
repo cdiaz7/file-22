@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="fig2-mm5" name="Figure 2 - AI-agent operational workflow">
+    <mxGraphModel dx="1768" dy="1015" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="940" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EXP" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#1F3A5F;verticalAlign=middle;" value="&lt;b&gt;EVALUATORS / EXPERTS&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6B7A&quot;&gt;linguistic judgments&lt;br&gt;BWM preference vectors&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="180" x="63" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="DM" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#1F3A5F;verticalAlign=middle;" value="&lt;b&gt;DECISION-MAKERS&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6B7A&quot;&gt;receive reports &amp;amp; pathways&lt;br&gt;retain decision rights&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="180" x="702" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="AG" parent="1" style="swimlane;html=1;startSize=28;rounded=0;fillColor=#1F3A5F;swimlaneFillColor=#F7F9FB;strokeColor=#1F3A5F;strokeWidth=1;fontFamily=Times New Roman;fontSize=16;fontStyle=1;fontColor=#FFFFFF;horizontal=1;" value="AI AGENT — deterministic, auditable orchestrator (Layer 5)" vertex="1">
+          <mxGeometry height="160" width="860" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="F1" parent="AG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="&lt;b&gt;F1&lt;/b&gt; · Data interpretation&#xa;&amp;amp; consistency check" vertex="1">
+          <mxGeometry height="84" width="180" x="23" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="F2" parent="AG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="&lt;b&gt;F2&lt;/b&gt; · Assessment&#xa;orchestration" vertex="1">
+          <mxGeometry height="84" width="180" x="236" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="F3" parent="AG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="&lt;b&gt;F3&lt;/b&gt; · Explainable&#xa;decision support" vertex="1">
+          <mxGeometry height="84" width="180" x="449" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="F4" parent="AG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F3A5F;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="&lt;b&gt;F4&lt;/b&gt; · Prescriptive&#xa;pathway generation" vertex="1">
+          <mxGeometry height="84" width="180" x="662" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ef12" edge="1" parent="AG" source="F1" style="endArrow=block;endSize=6;html=1;strokeColor=#1F3A5F;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontSize=16;" target="F2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ef34" edge="1" parent="AG" source="F3" style="endArrow=block;endSize=6;html=1;strokeColor=#1F3A5F;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontSize=16;" target="F4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CORE" parent="1" style="swimlane;html=1;startSize=28;rounded=0;fillColor=#6E6242;swimlaneFillColor=#F5F3EC;strokeColor=#6E6242;strokeWidth=1;fontFamily=Times New Roman;fontSize=16;fontStyle=1;fontColor=#FFFFFF;horizontal=1;" value="MCDM CORE (Layer 4)" vertex="1">
+          <mxGeometry height="150" width="560" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="C1" parent="CORE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6E6242;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="q-ROF&#xa;aggregation" vertex="1">
+          <mxGeometry height="70" width="160" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="C2" parent="CORE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6E6242;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="Bayesian BWM&#xa;weights + credal ranking" vertex="1">
+          <mxGeometry height="70" width="160" x="200" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="C3" parent="CORE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6E6242;fontFamily=Times New Roman;fontSize=16;fontColor=#2B2B2B;" value="ELECTRE TRI-nC&#xa;assignment (λ)" vertex="1">
+          <mxGeometry height="70" width="160" x="380" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ec12" edge="1" parent="CORE" source="C1" style="endArrow=block;endSize=6;html=1;strokeColor=#6E6242;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontSize=16;" target="C2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ec23" edge="1" parent="CORE" source="C2" style="endArrow=block;endSize=6;html=1;strokeColor=#6E6242;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontSize=16;" target="C3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AUD" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#EFF2F0;strokeColor=#4F6151;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#3D4C40;verticalAlign=middle;" value="&lt;b&gt;AUDIT TRAIL&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6B7A&quot;&gt;per-case fingerprint&lt;br&gt;reproducible · traceable&lt;br&gt;contestable&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="200" x="680" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="x1" edge="1" parent="1" source="EXP" style="endArrow=block;endSize=8;html=1;strokeColor=#1F3A5F;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#5B6B7A;exitX=0.5;exitY=1;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;align=left;spacingLeft=18;" target="F1" value="structured elicitation">
+          <mxGeometry relative="1" x="-0.5435" y="-15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x2" edge="1" parent="1" source="F2" style="endArrow=block;endSize=8;html=1;strokeColor=#1F3A5F;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#5B6B7A;exitX=0.5;exitY=1;entryX=0.582;entryY=0;labelBackgroundColor=#FFFFFF;align=left;spacingLeft=18;" target="CORE" value="performance matrix + weights">
+          <mxGeometry relative="1" x="-0.1887" y="-78" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x3" edge="1" parent="1" source="CORE" style="endArrow=block;endSize=8;html=1;strokeColor=#6E6242;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#6E6242;exitX=0.943;exitY=0.007;entryX=0.433;entryY=1;labelBackgroundColor=#FFFFFF;align=left;spacingLeft=18;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="F3" value="category assignments&#xa;σ(a,b) · binding constraints">
+          <mxGeometry relative="1" x="-0.6469" y="63" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x4" edge="1" parent="1" source="F4" style="endArrow=block;endSize=8;html=1;strokeColor=#1F3A5F;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#5B6B7A;exitX=0.5;exitY=0;entryX=0.5;entryY=1;labelBackgroundColor=#FFFFFF;align=left;spacingLeft=18;" target="DM" value="reports · explanations capability pathways">
+          <mxGeometry relative="1" x="0.5652" y="255" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x5" edge="1" parent="1" source="DM" style="endArrow=open;endSize=8;dashed=1;html=1;strokeColor=#5B6B7A;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#5B6B7A;exitX=1;exitY=0.5;entryX=1;entryY=0.25;labelBackgroundColor=#FFFFFF;verticalAlign=middle;" target="AG" value="human oversight · validation&#xa;(the agent never decides)">
+          <mxGeometry relative="1" x="-0.3118" y="68" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="922" y="66" />
+              <mxPoint x="922" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x6" edge="1" parent="1" style="endArrow=block;endSize=8;dashed=1;html=1;strokeColor=#4F6151;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=16;fontColor=#4F6151;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" target="AUD" value="every step logged">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="310" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x7" edge="1" parent="1" source="CORE" style="endArrow=block;endSize=8;dashed=1;html=1;strokeColor=#4F6151;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontFamily=Times New Roman;fontSize=16;" target="AUD">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B1" parent="1" style="ellipse;html=1;fillColor=#1F3A5F;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;fontFamily=Times New Roman;" value="1" vertex="1">
+          <mxGeometry height="22" width="22" x="142" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="B2" parent="1" style="ellipse;html=1;fillColor=#1F3A5F;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;fontFamily=Times New Roman;" value="2" vertex="1">
+          <mxGeometry height="22" width="22" x="355" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="B3" parent="1" style="ellipse;html=1;fillColor=#1F3A5F;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;fontFamily=Times New Roman;" value="3" vertex="1">
+          <mxGeometry height="22" width="22" x="543" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="B4" parent="1" style="ellipse;html=1;fillColor=#1F3A5F;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;fontFamily=Times New Roman;" value="4" vertex="1">
+          <mxGeometry height="22" width="22" x="781" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="B5" parent="1" style="ellipse;html=1;fillColor=#5B6B7A;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;fontFamily=Times New Roman;" value="5" vertex="1">
+          <mxGeometry height="22" width="22" x="911" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="LEG" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=9;fontColor=#5B6B7A;" value="→ data flow (badges 1–5: processing order)     ⇢ dashed: human oversight / audit logging     cylinder: persistent record" vertex="1">
+          <mxGeometry height="30" width="700" x="40" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
